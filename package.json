@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Google Sheetsとつながる英単熟語4択学習アプリ",
   "scripts": {
-    "test": "node --test tests/*.test.mjs",
+    "test": "node --test tests/core.test.mjs tests/progress.test.mjs",
     "start": "python -m http.server 8080"
   }
 }

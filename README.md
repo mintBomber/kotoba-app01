@@ -53,7 +53,7 @@ Pythonが`py`コマンドとしてインストールされている場合は、`
 テストはNode.jsで実行します。依存パッケージのインストールは不要です。
 
 ```powershell
-node --test tests/*.test.mjs
+node --test tests/core.test.mjs tests/progress.test.mjs
 ```
 
 ## GitHub Pagesで無料公開する
