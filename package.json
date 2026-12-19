@@ -1,0 +1,11 @@
+{
+  "name": "kotoba-english-learning",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Google Sheetsとつながる英単熟語4択学習アプリ",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "python -m http.server 8080"
+  }
+}

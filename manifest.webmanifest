@@ -1,0 +1,11 @@
+{
+  "name": "kotoba — 英単熟語学習",
+  "short_name": "kotoba",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8f9",
+  "theme_color": "#174c3c",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
